@@ -61,8 +61,8 @@ El objetivo principal es demostrar buenas prácticas de desarrollo Full Stack ut
 
 ## Backend
 
-* Laravel 12
-* PHP 8.3
+* Laravel 13
+* PHP 8.4
 * MySQL
 
 ## Frontend
@@ -110,7 +110,7 @@ Encargados de la lógica de negocio.
 
 ### Form Requests
 
-Validaciones centralizadas.
+Validaciones.
 
 * StoreProjectRequest
 * UpdateProjectRequest
@@ -161,7 +161,7 @@ Estos hooks encapsulan la comunicación con el backend y el manejo de estados de
 
 Para ejecutar correctamente el proyecto se requiere:
 
-* PHP >= 8.3
+* PHP >= 8.4
 * Composer
 * Node.js >= 20
 * NPM >= 10
@@ -186,7 +186,7 @@ Fileinfo
 ## Clonar repositorio
 
 ```bash
-git clone <url-repositorio>
+git clone 
 
 cd webapp-task
 ```
@@ -253,10 +253,10 @@ Frontend:
 npm run dev
 ```
 
-Para compilación de producción:
+Para ejecución completa:
 
 ```bash
-npm run build
+composer run dev
 ```
 
 ---
@@ -307,27 +307,6 @@ La interfaz actualiza la información sin recargar la página completa utilizand
 * Validación mediante Form Requests.
 * Restricción de acceso por propietario.
 * Protección CSRF incluida por Laravel.
-
----
-
-# 🚧 Mejoras Futuras
-
-* React Query.
-* Paginación.
-* Filtros avanzados.
-* Búsqueda de proyectos y tareas.
-* Confirmaciones mediante modal.
-* Dashboard analítico.
-* Pruebas unitarias.
-* Pruebas de integración.
-* Dockerización del proyecto.
-* Cobertura automatizada de testing.
-
----
-
-# 👨‍💻 Autor
-
-Desarrollado como parte de una prueba técnica utilizando Laravel, React, TypeScript e Inertia.js.
 
 ---
 

@@ -186,17 +186,17 @@ Fileinfo
 ## Clonar repositorio
 
 ```bash
-git clone 
+git clone https://github.com/LuisFMC2000/webapp-task-manager.git
 
 cd webapp-task
 ```
 
-## Instalar dependencias
+## Instalar dependencias (por temas de seguridad usamos --ignore-scripts)
 
 ```bash
 composer install
 
-npm install
+npm install --ignore-scripts
 ```
 
 ---
